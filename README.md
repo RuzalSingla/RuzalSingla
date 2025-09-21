@@ -42,29 +42,10 @@
 
 ---
 
-## 🧩 Fun Interactive Game  
-
-### 🎮 Rock-Paper-Scissors  
-```javascript
-
-function rps(userChoice) {
-  const choices = ["rock", "paper", "scissors"];
-  const computer = choices[Math.floor(Math.random() * 3)];
-  if (userChoice === computer) return "🤝 It's a tie!";
-  if (
-    (userChoice === "rock" && computer === "scissors") ||
-    (userChoice === "paper" && computer === "rock") ||
-    (userChoice === "scissors" && computer === "paper")
-  ) return `🎉 You win! Computer chose ${computer}`;
-  return `😢 You lose! Computer chose ${computer}`;
-}
-rps("rock") // try: "rock" | "paper" | "scissors"
-
-
 📬 Connect With Me
 
 GitHub: @RuzalSingla
 
-LinkedIn: Your LinkedIn
+LinkedIn: [Ruzal Singla](https://www.linkedin.com/in/ruzal-singla-a05861324/)
 
-Twitter: @yourhandle
+
